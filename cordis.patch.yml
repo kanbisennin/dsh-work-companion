@@ -1,0 +1,4 @@
+- insert:
+    - id: work-companion
+      name: 'dsh-work-companion'
+      config: {}

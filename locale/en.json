@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Work Companion",
+    "description": "A work companion pet that lives beside the composer — whoever you want sits there. On the blank home and on the docked composer alike, she stays glued to the input card: waiting patiently when idle, pondering with a hand to her chin while the agent thinks, and talking as answers stream out — three animations switching automatically with the task state. Click the gear chip on the pet to tune playback speed, pet size and the gap to the card, or import your own GIF for each state. Animations and settings live only in this browser; nothing ever leaves the machine.",
+    "detail": "docs/DETAIL.md"
+  }
+}

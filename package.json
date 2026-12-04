@@ -1,0 +1,33 @@
+{
+  "name": "dsh-work-companion",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A work companion pet floating beside the composer card — whoever you want sits there. Switches between idle, thinking, and generating animations with adjustable speed and user-imported GIFs",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "pet",
+    "companion",
+    "animated-gif"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kanbisennin/dsh-work-companion.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-locale", "@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
