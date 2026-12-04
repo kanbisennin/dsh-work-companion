@@ -1,4 +1,4 @@
-# 谁陪着你都可以 / Work Companion
+# Work Companion
 
 A work companion pet that floats beside the conversation composer — whoever you want sits there. 常驻在对话输入框旁的工作陪伴桌宠，想要谁陪着你都可以，跟随智能体的工作状态播放动画，内置三段动画预设（等待/思考/说话）。
 
