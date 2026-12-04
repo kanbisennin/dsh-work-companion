@@ -10,6 +10,12 @@ A work companion pet that floats beside the conversation composer — whoever yo
 
 未开始任务时播放**空闲**动画；智能体运行中播放**思考**动画；回答文字流出时播放**生成**动画；本轮结束回到空闲。首页与底部停靠的输入框都会跟随。
 
+## Install / 安装
+
+```bash
+dsh plugin --profile web add github:kanbisennin/dsh-work-companion
+```
+
 ## Settings / 设置
 
 Click the small gear button attached to the pet's top-right corner. 点击宠物右上角的小齿轮按钮：
